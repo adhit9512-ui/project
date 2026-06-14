@@ -1,0 +1,4 @@
+function deleteData(id) {
+    // Hapus data berdasarkan ID
+    console.log("Data dengan ID", id, "berhasil dihapus");
+}

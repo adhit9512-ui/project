@@ -1,0 +1,4 @@
+function updateData(id, data) {
+    // Update data berdasarkan ID
+    console.log("Data dengan ID", id, "berhasil diupdate:", data);
+}

@@ -1,0 +1,4 @@
+function createData(data) {
+    // Tambah data
+    console.log("Data berhasil ditambahkan:", data);
+}

@@ -1,0 +1,4 @@
+function getAllData() {
+    // Ambil semua data
+    console.log("Menampilkan semua data");
+}
